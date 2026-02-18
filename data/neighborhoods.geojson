@@ -1,0 +1,100 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "Downtown",
+        "population": 12000,
+        "avg_income": 95000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.425, 37.772],
+          [-122.410, 37.772],
+          [-122.410, 37.780],
+          [-122.425, 37.780],
+          [-122.425, 37.772]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "Mission District",
+        "population": 54000,
+        "avg_income": 72000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.425, 37.762],
+          [-122.405, 37.762],
+          [-122.405, 37.772],
+          [-122.425, 37.772],
+          [-122.425, 37.762]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "SoMa",
+        "population": 28000,
+        "avg_income": 110000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.410, 37.762],
+          [-122.395, 37.762],
+          [-122.395, 37.780],
+          [-122.410, 37.780],
+          [-122.410, 37.762]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Castro",
+        "population": 21000,
+        "avg_income": 88000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.442, 37.762],
+          [-122.425, 37.762],
+          [-122.425, 37.775],
+          [-122.442, 37.775],
+          [-122.442, 37.762]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "Noe Valley",
+        "population": 17000,
+        "avg_income": 130000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.442, 37.748],
+          [-122.405, 37.748],
+          [-122.405, 37.762],
+          [-122.442, 37.762],
+          [-122.442, 37.748]
+        ]]
+      }
+    }
+  ]
+}
